@@ -1,0 +1,165 @@
+/* Reset default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('https://www.example.com/your-background-image.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.navbar {
+    background-color: rgb(23, 198, 163) ;
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+}
+
+.navbar-brand img {
+    width: 150px;
+    height: 80px;
+}
+
+.nav-link {
+    color: #000000;
+    font-size: 16px;
+    padding: 10px 15px;
+ 
+}
+
+.nav-link:hover {
+    color: #0056b3;
+    
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler-icon {
+    background-image: url('data:image/svg+xml;base64,...'); /* Optionally customize */
+}
+
+
+/* Container styling */
+.container {
+    max-width: 800px;
+    background: rgba(255, 255, 255, 0.9); /* Semi-transparent white background */
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* More pronounced shadow */
+}
+
+/* Header styling */
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #007BFF; /* Blue color for the main title */
+    font-size: 2.5rem; /* Larger font size */
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+header p {
+    color: #555;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Contact info section styling */
+.contact-info {
+    margin-bottom: 30px;
+}
+
+.contact-info h2 {
+    color: #007BFF;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.contact-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-item {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.contact-item:hover {
+    background: #e9ecef;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.contact-item h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.contact-item p {
+    margin-bottom: 10px;
+}
+
+.contact-item a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+
+/* Social media section styling */
+.social-media {
+    text-align: center;
+}
+
+.social-media h2 {
+    color: #007BFF;
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.social-media p {
+    margin-bottom: 15px;
+}
+
+.social-links {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-links li {
+    margin: 0;
+}
+
+.social-links a {
+    color: #007BFF;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
